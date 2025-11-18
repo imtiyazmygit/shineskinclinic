@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Shine Skin Clinic in Santosh Nagar, Hyderabad offers advanced skin and hair treatments by Dr. Heena Firdous. Specializing in acne treatment, hair loss therapy, skin whitening, anti-aging, and laser treatments." />
+  <meta name="keywords" content="dermatologist Hyderabad, skin clinic Santosh Nagar, Dr. Heena Firdous, acne treatment, hair loss therapy, skin whitening, anti-aging, laser hair removal" />
+  <meta name="author" content="Shine Skin Clinic" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Shine Skin Clinic - Advanced Skin & Hair Treatments in Hyderabad" />
+  <meta property="og:description" content="Expert dermatology services by Dr. Heena Firdous in Santosh Nagar, Hyderabad. Acne treatment, hair loss therapy, skin whitening & more." />
+  <meta property="og:image" content="images/clinic-hero.jpg" />
+  <meta property="og:url" content="https://yourwebsite.com/" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shine Skin Clinic - Advanced Skin & Hair Treatments" />
+  <meta name="twitter:description" content="Expert dermatology services in Santosh Nagar, Hyderabad" />
+  <meta name="twitter:image" content="images/clinic-hero.jpg" />
+  
+  <title>Shine Skin Clinic - Home</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  
+</head>
+<body>
+  <header>
+    <div class="logo">Shine Skin Clinic</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Advanced Skin &amp; Hair Treatments</h1>
+    <p>By Dr. Heena Firdous - Dermatologist in Santosh Nagar, Hyderabad</p>
+  </section>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Welcome to Shine Skin Clinic</h2>
+      <p>Your trusted destination for comprehensive skin and hair care with cutting-edge technology and personalized treatments.</p>
+    </section>
+
+    <section class="quick-services">
+      <h2>Our Popular Services</h2>
+      <div class="service-cards">
+        <button class="card" data-service="acne" aria-haspopup="dialog" aria-controls="serviceModal">Acne &amp; Scar Treatment</button>
+        <button class="card" data-service="hair" aria-haspopup="dialog" aria-controls="serviceModal">Hair Loss Therapy</button>
+        <button class="card" data-service="whitening" aria-haspopup="dialog" aria-controls="serviceModal">Skin Whitening &amp; Pigmentation</button>
+      </div>
+      <a href="services.html" class="btn">View All Services</a>
+    </section>
+
+    <section class="contact-cta">
+      <h2>Book Your Appointment Today</h2>
+      <p>Contact us to get a personalized consultation with Dr. Heena Firdous.</p>
+      <a href="contact.html" class="btn">Contact Us</a>
+    </section>
+  </main>
+
+  <!-- Modal Popup -->
+  <div id="serviceModal" class="modal" tabindex="-1" role="dialog" aria-hidden="true" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <h2 id="modalTitle"></h2>
+      <p id="modalInfo" class="modal-info"></p>
+      <div class="before-after-gallery" id="modalGallery"></div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Shine Skin Clinic | Santosh Nagar, Hyderabad
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Service Details - Shine Skin Clinic</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .before-after-gallery {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+    }
+    .before-after-item {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgb(0 0 0 / 0.07);
+      padding: 1rem;
+      text-align: center;
+      width: 260px;
+    }
+    .before-after-item img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+    }
+    .service-title {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 2rem;
+      color: #008080;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Shine Skin Clinic</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="service-title" id="serviceTitle"></h1>
+    <div class="before-after-gallery" id="gallery"></div>
+    <div style="text-align:center;">
+      <a href="services.html" class="btn">Back to All Services</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Shine Skin Clinic | Santosh Nagar, Hyderabad
+  </footer>
+
+  <script>
+    // Service data
+    const services = {
+      acne: {
+        title: "Acne & Scar Treatment",
+        images: [
+          { before: "images/acne-before.jpg", after: "images/acne-after.jpg" }
+        ]
+      },
+      hair: {
+        title: "Hair Loss Therapy",
+        images: [
+          { before: "images/hair-before.jpg", after: "images/hair-after.jpg" }
+        ]
+      },
+      whitening: {
+        title: "Skin Whitening & Pigmentation",
+        images: [
+          { before: "images/whitening-before.jpg", after: "images/whitening-after.jpg" }
+        ]
+      }
+    };
+
+    // Get service from URL
+    const params = new URLSearchParams(window.location.search);
+    const serviceKey = params.get("service");
+    const service = services[serviceKey];
+
+    // Render service details
+    if (service) {
+      document.getElementById("serviceTitle").textContent = service.title;
+      const gallery = document.getElementById("gallery");
+      service.images.forEach(img => {
+        gallery.innerHTML += `
+          <div class="before-after-item">
+            <div><strong>Before</strong></div>
+            <img src="${img.before}" alt="Before ${service.title}">
+            <div><strong>After</strong></div>
+            <img src="${img.after}" alt="After ${service.title}">
+          </div>
+        `;
+      });
+    } else {
+      document.getElementById("serviceTitle").textContent = "Service Not Found";
+      document.getElementById("gallery").innerHTML = "<p>Sorry, we couldn't find details for this service.</p>";
+    }
+  </script>
+</body>
+</html>

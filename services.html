@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Comprehensive dermatology services including acne treatment, hair loss therapy, skin whitening, anti-aging, laser hair removal, chemical peels, and tattoo removal at Shine Skin Clinic." />
+  <meta name="keywords" content="acne treatment Hyderabad, hair loss therapy, skin whitening, laser hair removal, chemical peels, anti-aging treatments, tattoo removal" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Our Services - Shine Skin Clinic" />
+  <meta property="og:description" content="Advanced dermatology and cosmetic treatments in Santosh Nagar, Hyderabad" />
+  <meta property="og:type" content="website" />
+  
+  <title>Our Services - Shine Skin Clinic</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Shine Skin Clinic</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="services-section">
+      <h1>Our Services</h1>
+      <div class="service-grid">
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=101" alt="Acne &amp; Scar Treatment" loading="lazy" />
+          <h3>Acne &amp; Scar Treatment</h3>
+          <p>Targets active acne and post-acne scarring with peels, lasers, and personalized routines.</p>
+          <button class="btn" data-service="acne" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=102" alt="Hair Loss &amp; Thinning Therapy" loading="lazy" />
+          <h3>Hair Loss &amp; Thinning Therapy</h3>
+          <p>Treats thinning and hair fall with PRP, medications, and supportive therapies.</p>
+          <button class="btn" data-service="hair" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=103" alt="Skin Whitening &amp; Pigmentation" loading="lazy" />
+          <h3>Skin Whitening &amp; Pigmentation</h3>
+          <p>Reduces pigmentation and evens skin tone using peels and laser toning.</p>
+          <button class="btn" data-service="whitening" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=104" alt="Anti-Aging &amp; Wrinkle Reduction" loading="lazy" />
+          <h3>Anti-Aging &amp; Wrinkle Reduction</h3>
+          <p>Softens lines and boosts collagen for smoother, youthful-looking skin.</p>
+          <button class="btn" data-service="antiaging" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=105" alt="Laser Hair Removal" loading="lazy" />
+          <h3>Laser Hair Removal</h3>
+          <p>Long-term hair reduction that is precise, quick, and comfortable.</p>
+          <button class="btn" data-service="laserhair" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=106" alt="Chemical Peels &amp; Facials" loading="lazy" />
+          <h3>Chemical Peels &amp; Facials</h3>
+          <p>Customized peels and medi-facials to brighten, clear, and refresh your skin.</p>
+          <button class="btn" data-service="chemical" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=107" alt="Tattoo &amp; Mole Removal" loading="lazy" />
+          <h3>Tattoo &amp; Mole Removal</h3>
+          <p>Fades or removes unwanted ink and benign lesions safely.</p>
+          <button class="btn" data-service="tattoo" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+        <div class="service-card">
+          <img src="https://picsum.photos/600/420?random=108" alt="General Dermatology Consultation" loading="lazy" />
+          <h3>General Dermatology Consultation</h3>
+          <p>Comprehensive diagnosis and treatment for common skin conditions.</p>
+          <button class="btn" data-service="general" aria-haspopup="dialog" aria-controls="serviceModal">View Examples</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Popup (same markup as on home page) -->
+  <div id="serviceModal" class="modal" tabindex="-1" role="dialog" aria-hidden="true" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <h2 id="modalTitle"></h2>
+      <p id="modalInfo" class="modal-info"></p>
+      <div class="before-after-gallery" id="modalGallery"></div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Shine Skin Clinic | Santosh Nagar, Hyderabad
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
